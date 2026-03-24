@@ -2,23 +2,30 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Індикатор прогресу</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Головна — Кафедра ІТ</title>
 </head>
 <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="pages/about.html">Про кафедру</a></li>
+                <li><a href="pages/contacts.html">Контакти</a></li>
+                <li><a href="pages/faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="container">
-        <h1>Завантаження...</h1>
-        
-        <div class="progress-box">
-            <div id="progress-bar"></div>
-        </div>
+    <main>
+        <section>
+            <h1>Вітаємо на сайті кафедри ІТ</h1>
+            <p>Наша <strong>мета</strong> — підготовка кваліфікованих спеціалістів у галузі <em>інформаційних технологій</em>.</p>
+            <img src="images/logo.png" alt="Логотип інституту" width="300">
+        </section>
+    </main>
 
-        <p id="status">Прогрес: 0%</p>
-        <button id="add-btn">Додати 10%</button>
-        <button id="reset-btn">Очистити</button>
-    </div>
-
-    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2026 Кафедра ІТ. Всі права захищені.</p>
+    </footer>
 </body>
 </html>
