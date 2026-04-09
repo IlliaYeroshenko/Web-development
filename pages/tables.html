@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Розклад занять студента</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Головна</a></li>
+                <li><a href="tables.html">Розклад занять</a></li>
+                <li><a href="tv-program.html">Переглянути Телепрограму</a></li>
+                <li><a href="chessboard.html">Переглянути Шахівницю</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <table>
+            <caption>Розклад занять на І половину тижня</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Час</th>
+                    <th scope="col">Понеділок</th>
+                    <th scope="col">Вівторок</th>
+                    <th scope="col">Середа</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">08:30 - 10:05</th>
+                    <td>Вища математика</td>
+                    <td>Фізика</td>
+                    <td>Програмування</td>
+                </tr>
+                <tr>
+                    <th scope="row">10:25 - 12:00</th>
+                    <td colspan="2">Спільна лекція потоку</td>
+                    <td>Англійська мова</td>
+                </tr>
+                <tr>
+                    <th scope="row">12:20 - 13:55</th>
+                    <td>Філософія</td>
+                    <td rowspan="2">Лабораторна з фізики</td>
+                    <td>Бази даних</td>
+                </tr>
+                <tr>
+                    <th scope="row">14:15 - 15:50</th>
+                    <td>Вікно</td>
+                    <td>Фізичне виховання</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+
+</html>

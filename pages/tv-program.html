@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Телепрограма</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="tables.html"> - Назад до списку таблиць</a>
+    </header>
+
+    <main>
+        <h1>Телепрограма на день</h1>
+        <table>
+            <caption>Програма передач для трьох каналів</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Час</th>
+                    <th scope="col">ICTV</th>
+                    <th scope="col">1+1</th>
+                    <th scope="col">Новий Канал</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">08:00 - 10:00</th>
+                    <td rowspan="2">Ранкове шоу</td>
+                    <td>Новини</td>
+                    <td>Мультфільми</td>
+                </tr>
+                <tr>
+                    <th scope="row">10:00 - 12:00</th>
+                    <td rowspan="2">Художній фільм</td>
+                    <td>Комедійний серіал</td>
+                </tr>
+                <tr>
+                    <th scope="row">12:00 - 14:00</th>
+                    <td>Факти дня</td>
+                    <td>Шоу "Хто зверху?"</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+
+</html>
