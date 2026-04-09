@@ -23,21 +23,37 @@
     </header>
 
     <main>
-        <h1>Часті питання</h1>
         <section>
-            <h3>Як вступити на кафедру?</h3>
-            <p>Потрібно скласти НМТ та подати заяву через електронний кабінет вступника.</p>
+            <h2>Контактна інформація</h2>
+            <address>
+                <p><strong>Адреса:</strong> м. Харків</p>
+                <p><strong>Телефон:</strong> <a href="tel:+380000000000">+380 00 000 00 00</a></p>
+                <p><strong>Email:</strong> <a href="mailto:it-dept@university.edu.ua">it-dept@university.edu.ua</a></p>
+            </address>
         </section>
+
         <section>
-            <h3>Які мови програмування вивчаються?</h3>
-            <p>Ми вивчаємо <strong>C++</strong>, <strong>Java</strong>, <strong>JavaScript</strong> та
-                <strong>Python</strong>.</p>
+            <h2>Напишіть нам</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Ваше ім'я:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Ваш Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="message">Повідомлення:</label><br>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </p>
+                <button type="submit">Відправити повідомлення</button>
+            </form>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Кафедра ІТ.</p>
+        <p>&copy; 2026 Кафедра ІТ</p>
     </footer>
 </body>
-
 </html>
