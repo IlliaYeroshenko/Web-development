@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Замовлення піци</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #fff5e6; }
+        .pizza-form { max-width: 450px; background: white; padding: 25px; border-radius: 15px; border: 2px solid #e67e22; }
+        h2 { color: #d35400; text-align: center; }
+        section { margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+        h3 { font-size: 1.1em; color: #2c3e50; }
+        label { cursor: pointer; margin-right: 15px; }
+        .input-full { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px; }
+        .btn-order { width: 100%; background: #27ae60; color: white; padding: 12px; border: none; border-radius: 5px; font-size: 1.1em; cursor: pointer; }
+        .btn-order:hover { background: #219150; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <li><a href="../index.html">Головна</a></li>
+        </nav>
+    </header>
+
+    <div class="pizza-form">
+        <h2>🍕 Pizza Delivery</h2>
+        <form action="/order-pizza" method="POST">
+
+            <section>
+                <h3>1. Оберіть розмір піци:</h3>
+                <input type="radio" id="small" name="size" value="small" required>
+                <label for="small">Мала (25см)</label><br>
+                
+                <input type="radio" id="medium" name="size" value="medium">
+                <label for="medium">Середня (30см)</label><br>
+                
+                <input type="radio" id="large" name="size" value="large">
+                <label for="large">Велика (40см)</label>
+            </section>
+
+            <section>
+                <h3>2. Додати інгредієнти:</h3>
+                <input type="checkbox" id="cheese" name="extra" value="cheese">
+                <label for="cheese">Подвійний сир</label><br>
+                
+                <input type="checkbox" id="bacon" name="extra" value="bacon">
+                <label for="bacon">Бекон</label><br>
+                
+                <input type="checkbox" id="mushrooms" name="extra" value="mushrooms">
+                <label for="mushrooms">Гриби</label>
+            </section>
+
+            <section>
+                <h3>3. Дані для доставки:</h3>
+                <div>
+                    <label for="address">Адреса доставки:</label>
+                    <input type="text" id="address" name="address" class="input-full" placeholder="Вулиця, будинок, квартира" required>
+                </div>
+                <br>
+                <div>
+                    <label for="phone">Контактний телефон:</label>
+                    <input type="tel" id="phone" name="phone" class="input-full" 
+                           placeholder="093-123-45-67" 
+                           pattern="[0-9]{3}-[0-9]{3}-[0-9]{2}-[0-9]{2}" 
+                           required>
+                    <small>Формат: 0XX-XXX-XX-XX</small>
+                </div>
+            </section>
+
+            <button type="submit" class="btn-order">Підтвердити замовлення</button>
+        </form>
+    </div>
+
+</body>
+</html>

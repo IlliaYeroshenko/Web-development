@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Адмін-панель: Додавання товару</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; padding: 40px; }
+        .admin-form { max-width: 600px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h2 { border-bottom: 2px solid #3498db; padding-bottom: 10px; color: #2c3e50; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; color: #34495e; }
+        input[type="text"], input[type="number"], select, textarea, input[type="file"] {
+            width: 100%; padding: 10px; border: 1px solid #dcdde1; border-radius: 5px; box-sizing: border-box;
+        }
+        select[multiple] { height: 100px; }
+        .hint { font-size: 0.85em; color: #7f8c8d; margin-top: 5px; }
+        .btn-submit { background-color: #3498db; color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; width: 100%; }
+        .btn-submit:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+
+     <header>
+        <nav>
+            <li><a href="../index.html">Головна</a></li>
+        </nav>
+    </header>
+
+    <div class="admin-form">
+        <h2>📦 Новий товар</h2>
+        <form action="/add-product" method="POST" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label for="p-name">Назва товару:</label>
+                <input type="text" id="p-name" name="product_name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="sku">Артикул:</label>
+                <input type="text" id="sku" name="sku" 
+                       placeholder="Напр: ABC123" 
+                       pattern="[A-Z0-9]+" 
+                       title="Тільки великі латинські літери та цифри" required>
+                <div class="hint">Дозволено лише великі літери (A-Z) та цифри.</div>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Категорії (можна обрати декілька):</label>
+                <select id="category" name="categories" multiple required>
+                    <option value="electronics">Електроніка</option>
+                    <option value="appliances">Побутова техніка</option>
+                    <option value="smartphones">Смартфони</option>
+                    <option value="audio">Аудіо та звук</option>
+                    <option value="sale">Акційні товари</option>
+                </select>
+                <div class="hint">Утримуйте Ctrl (або Cmd), щоб обрати кілька.</div>
+            </div>
+
+            <div class="form-group">
+                <label for="desc">Опис товару:</label>
+                <textarea id="desc" name="description" rows="5" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="price">Ціна (₴):</label>
+                <input type="number" id="price" name="price" 
+                       step="0.01" min="0" placeholder="0.00" required>
+            </div>
+
+            <div class="form-group">
+                <label for="photos">Фотографії товару (до 5 шт):</label>
+                <input type="file" id="photos" name="product_photos" accept="image/*" multiple>
+                <div class="hint">Можна вибрати кілька файлів одночасно.</div>
+            </div>
+
+            <button type="submit" class="btn-submit">Опублікувати товар</button>
+        </form>
+    </div>
+
+</body>
+</html>
